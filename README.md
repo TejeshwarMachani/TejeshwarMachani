@@ -14,7 +14,7 @@
 - 🎓 Pursuing an **MCA (specialization in Data Science)** at Nitte University, Bengaluru
 - 🤖 Interested in **Generative AI**, **NLP**, and **applied Machine Learning**
 - 💼 Currently an **AIML Intern @ FlyrankAI**
-- 🌱 Previously explored prompt engineering at **Rochester Institute of Technology (RIT), NY** and completed a Software Engineering simulation with **JPMorgan Chase & Co.**
+- 🌱 Previously interned as a prompt engineer at **Rochester Institute of Technology (RIT), NY** and completed a Software Engineering simulation with **JPMorgan Chase & Co.**
 - 📜 Certified by **IBM, Google, Cisco, and Harvard University**
 
 ---
