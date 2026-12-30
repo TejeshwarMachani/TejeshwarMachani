@@ -11,10 +11,10 @@
 
 ### 🚀 About Me
 
-- 🎓 Pursuing an **MCA (specialization in Data Science)** at Nitte University, Bengaluru
-- 🤖 Interested in **Generative AI**, **NLP**, and **applied Machine Learning**
-- 🌱 Previously interned as a prompt engineer at **Rochester Institute of Technology (RIT), NY** and completed a Software Engineering simulation with **JPMorgan Chase & Co.**
-- 📜 Certified by **IBM, Google, Cisco, and Harvard University**
+- 🎓 Pursuing **MCA (specialization in Data Science)** at Nitte University, Bengaluru
+- 🤖 Interested in **AI Agents**,**Generative AI**, **NLP**, and **Machine Learning**
+- 🌱 Always learning and building new stuff with AI 
+- 📜 Certified by **IBM, Google, Cisco, Oracle and Harvard University**
 
 ---
 
